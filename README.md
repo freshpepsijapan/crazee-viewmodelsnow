@@ -6,7 +6,7 @@ A client-side mod for **SPT 4.1.6** that adds frost to AI clothing and gear, fir
 - Frost follows the model through reloads and other animations. Each carried weapon keeps its own coverage when you switch.
 - Weapons stored in a backpack track coverage and show it when drawn.
 
-[Download v1.0.6](https://github.com/freshpepsijapan/crazee-viewmodelsnow/releases/tag/v1.0.6)
+[Download v1.0.6 for SPT 4.1.6](https://github.com/freshpepsijapan/crazee-viewmodelsnow/releases/download/v1.0.6/crazee-viewmodelsnow-1.0.6-SPT-4.1.6-install.zip)
 
 ## Showcase
 
