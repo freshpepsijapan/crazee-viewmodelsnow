@@ -8,6 +8,16 @@ A client-side mod for **SPT 4.1.6** that adds frost to AI clothing and gear, fir
 
 [Download v1.0.6](https://github.com/freshpepsijapan/crazee-viewmodelsnow/releases/tag/v1.0.6)
 
+## Showcase
+
+**Without the addon**
+
+![First-person weapon and gloves during snowfall without the addon](without-addon.png)
+
+**With the addon enabled**
+
+![Frost buildup on the first-person weapon and sleeves with the addon enabled](addon-enabled.png)
+
 ## Installation
 
 1. Close the game and extract the release ZIP into your SPT folder.
